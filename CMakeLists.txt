@@ -7,6 +7,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_library(ens_netcode STATIC
     src/buffer.cpp
+    src/bit_field.cpp
     src/log.cpp
     src/time.cpp
     src/transport.cpp
